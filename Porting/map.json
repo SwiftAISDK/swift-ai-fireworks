@@ -20,7 +20,8 @@
       "Sources/SwiftAIFireworks/FireworksModels.swift",
       "Sources/SwiftAIFireworks/FireworksProvider.swift",
       "Sources/SwiftAIFireworks/ImageInputCapabilities.swift",
-      "Sources/SwiftAIFireworks/OpenAICompatibleChatFireworks.swift"
+      "Sources/SwiftAIFireworks/OpenAICompatibleChatFireworks.swift",
+      "Sources/SwiftAIFireworks/PublishedModelCapabilities.swift"
     ],
     "tests": [
       "Tests/SwiftAIFireworksTests/FireworksProviderTests.swift",
