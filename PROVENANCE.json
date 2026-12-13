@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-fireworks",
-  "version": "1.3.0",
-  "releaseID": "weekly-upstream-20261206",
+  "version": "1.3.1",
+  "releaseID": "weekly-upstream-20261213",
   "source": {
-    "commit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
-    "baseCommit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "commit": "3952c6803df060bf4bbf729b0908717f1228a11b",
+    "baseCommit": "3952c6803df060bf4bbf729b0908717f1228a11b",
     "workingTree": false,
-    "inputsSHA256": "88a3578f186faee06c0e0a35568011f2f5dc3dace80922669b8772a51934a37a"
+    "inputsSHA256": "f7b6b85f01b82b790b836c46ecfdfcb546ac740f0ac3cef007baba4143dfd606"
   },
   "dependencies": [
     {
@@ -21,22 +21,22 @@
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261206",
-      "notes": "Expose the published model capability lookup and align the native npm request identity. Upstream evidence reviewed against @ai-sdk/fireworks 3.0.104.",
-      "compatibility": "Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.2.0 to 1.9.0, swift-ai-openai-compatible 1.3.0 to 1.4.0."
+      "id": "weekly-upstream-20261213",
+      "notes": "Refresh the @ai-sdk/fireworks request identity to 3.0.109.",
+      "compatibility": "The version in the provider User-Agent changes. The request body and public API are unchanged."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-fireworks",
   "upstream": [
     {
       "name": "@ai-sdk/fireworks",
-      "reviewedVersion": "3.0.104",
+      "reviewedVersion": "3.0.109",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.fireworks`, `FireworksProviderTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
+      "evidence": "`AIProviders.fireworks`, `FireworksProviderTests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-hFRFTXRWGXohvtiTKL7uv+pHeXJguq9d87eeindYXQ46I2h4+s1iZmXRM8Gw0ctnvFGKx5o9fYG/mFCdkUsPPg==",
-      "sourceRef": "npm:@ai-sdk/fireworks@3.0.104",
-      "testRef": "768cd3ac4d4940cfe989a32d48dd3701d2ab835e",
+      "archiveIntegrity": "sha512-YTEb25I+aPRxJ8F+7DjOkhnIWzTWtWqjMckUDyej5vb3R7/xTb8slucRtwLE/NKhp/wqZx3CeNzdglYn7oK0Lw==",
+      "sourceRef": "npm:@ai-sdk/fireworks@3.0.109",
+      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "EmbeddingModelV4",
@@ -44,7 +44,7 @@
         "LanguageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
+      "contractReview": "Tree-shakeable Zod imports and type inference preserve the provider schemas and wire behavior. Refresh the @ai-sdk/fireworks request identity to 3.0.109."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -75,7 +75,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-fireworks/Sources/SwiftAIFireworks/FireworksProvider.swift",
-      "sha256": "cb18c607f46b9ce4bc737b3a522ff28abea42333cacc0369450bf8da93dd39a1"
+      "sha256": "2ddc4360eefe9b4a69ef4780e0e120fe506a83af703230c2e4f5a5a5dc5ea501"
     },
     {
       "canonicalPath": "Packages/swift-ai-fireworks/Sources/SwiftAIFireworks/ImageInputCapabilities.swift",
@@ -87,11 +87,11 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-fireworks/Sources/SwiftAIFireworks/PublishedModelCapabilities.swift",
-      "sha256": "5956aae910940c2e88800d4bccc928127f256f809435109b54ea413a1f20fdf8"
+      "sha256": "ee801f4e67ede2611627c1c5ce539fba5336f25703558205d8e03c1a1d453916"
     },
     {
       "canonicalPath": "Packages/swift-ai-fireworks/Tests/SwiftAIFireworksTests/FireworksProviderTests.swift",
-      "sha256": "9cfd695c56bd059d091c5662f81d3ac35172daa5d8e9bd919764c97f40dd5400"
+      "sha256": "d0add829d45bb75e549213f20651bd5ec03b6455ca3ddfcead49d1abe32597a5"
     },
     {
       "canonicalPath": "Packages/swift-ai-fireworks/Tests/SwiftAIFireworksTests/FireworksUpstreamParityTests.swift",
